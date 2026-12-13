@@ -1,0 +1,17 @@
+{
+  "name": "keyvansilverio",
+  "version": "1.0.0",
+  "description": "Self-updating GitHub profile README for Keyvan Silverio Monteiro — IT Leader | Cloud & Platform Engineering | SRE & DevOps | Applied AI",
+  "main": "index.js",
+  "scripts": {
+    "build": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mustache": "^4.2.0"
+  },
+  "author": "Keyvan Silverio Monteiro",
+  "license": "MIT"
+}

@@ -1,0 +1,65 @@
+<svg width="1200" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Keyvan Silverio Monteiro — IT Leader @ Serasa Experian | Cloud &amp; Platform Engineering | SRE &amp; DevOps | Applied AI (AIOps)">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent-line-dark" x1="60" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0.2"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="card-clip-dark">
+      <rect x="1" y="1" width="1198" height="228" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect width="1200" height="230" rx="14" fill="url(#bg-dark)"/>
+    <rect width="1200" height="230" fill="url(#grid-dark)"/>
+
+    <!-- Abstract cloud & mesh topology motif -->
+    <g opacity="0.28" stroke="#58a6ff" stroke-width="1.2">
+      <line x1="870" y1="54" x2="985" y2="38"/>
+      <line x1="985" y1="38" x2="1115" y2="76"/>
+      <line x1="870" y1="54" x2="940" y2="122"/>
+      <line x1="940" y1="122" x2="1065" y2="128"/>
+      <line x1="985" y1="38" x2="1065" y2="128"/>
+      <line x1="1065" y1="128" x2="1115" y2="76"/>
+      <line x1="940" y1="122" x2="890" y2="188"/>
+      <line x1="890" y1="188" x2="1025" y2="186"/>
+      <line x1="1065" y1="128" x2="1025" y2="186"/>
+      <line x1="1065" y1="128" x2="1142" y2="168"/>
+      <line x1="1025" y1="186" x2="1142" y2="168"/>
+    </g>
+
+    <g opacity="0.45">
+      <circle cx="870" cy="54" r="4" fill="#58a6ff"/>
+      <circle cx="985" cy="38" r="5" fill="#a371f7"/>
+      <circle cx="1115" cy="76" r="4" fill="#58a6ff"/>
+      <circle cx="940" cy="122" r="5" fill="#58a6ff"/>
+      <circle cx="1065" cy="128" r="6" fill="#a371f7"/>
+      <circle cx="890" cy="188" r="3.5" fill="#58a6ff"/>
+      <circle cx="1025" cy="186" r="4.5" fill="#a371f7"/>
+      <circle cx="1142" cy="168" r="4" fill="#58a6ff"/>
+    </g>
+
+    <circle cx="1065" cy="128" r="34" stroke="#a371f7" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="940" cy="122" r="52" stroke="#58a6ff" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- Typography -->
+    <text x="56" y="54" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">EXECUTIVE ENGINEERING PROFILE</text>
+
+    <text x="56" y="106" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">Keyvan Silverio Monteiro</text>
+
+    <text x="56" y="140" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">IT Leader @ Serasa Experian  ·  Cloud &amp; Platform Engineering  ·  SRE &amp; DevOps  ·  Applied AI (AIOps)</text>
+
+    <rect x="56" y="160" width="320" height="2" rx="1" fill="url(#accent-line-dark)"/>
+
+    <text x="56" y="190" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">São Paulo, Brazil  ·  Building Resilient Platforms Since 2009</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="229" rx="14" stroke="#30363d" stroke-width="1"/>
+</svg>
