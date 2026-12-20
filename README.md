@@ -163,7 +163,7 @@
 
 ### Live from São Paulo & Recent GitHub Activity
 
-- **São Paulo, Brazil:** 🌙 **21°C**, *mainly clear* · Sunrise **05:16** · Sunset **18:51** (BRT)
+- **São Paulo, Brazil:** ☁️ **24°C**, *overcast clouds* · Sunrise **05:16** · Sunset **18:51** (BRT)
 - [**quant-tree-turnover**](https://github.com/keyvansilverio/quant-tree-turnover) (`Python` · updated Dec 13, 2026) — Quant Tree Turnover: High-frequency GBDT + Capital Turnover trading engine for short-term crypto Up/Down markets
 - [**about-me**](https://github.com/keyvansilverio/about-me) (`JavaScript` · updated Dec 12, 2026) — My CV
 - [**mega-virada-bot**](https://github.com/keyvansilverio/mega-virada-bot) (`Python` · updated Dec 12, 2026) — Análise estatística da Mega-Sena / Mega da Virada e automação assistida via Playwright
@@ -184,7 +184,7 @@
 
 <p align="center">
   This <i>README</i> is automatically regenerated every <b>6 hours</b> via GitHub Actions.<br/>
-  Last refresh: <b>Sunday, December 20 at 01:27 BRT</b>
+  Last refresh: <b>Sunday, December 20 at 08:52 BRT</b>
 </p>
 <p align="center">
   <img alt="Update README Workflow" src="https://github.com/keyvansilverio/keyvansilverio/actions/workflows/update-readme.yml/badge.svg" />
