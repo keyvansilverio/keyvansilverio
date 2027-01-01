@@ -163,11 +163,11 @@
 
 ### Live from São Paulo & Recent GitHub Activity
 
-- **São Paulo, Brazil:** ☁️ **24°C**, *overcast clouds* · Sunrise **05:23** · Sunset **18:56** (BRT)
+- **São Paulo, Brazil:** ⛈️ **26°C**, *thunderstorm* · Sunrise **05:23** · Sunset **18:56** (BRT)
+- [**mega-virada-bot**](https://github.com/keyvansilverio/mega-virada-bot) (`Python` · updated Jan 1, 2027) — Análise estatística da Mega-Sena / Mega da Virada e automação assistida via Playwright
+- [**climaforte-guardiao-pmoc**](https://github.com/keyvansilverio/climaforte-guardiao-pmoc) (`Python` · updated Jan 1, 2027) — Guardião de Contratos PMOC — MVP híbrido de IA (FastAPI + React + Docker + Oracle Cloud Always Free)
 - [**quant-tree-turnover**](https://github.com/keyvansilverio/quant-tree-turnover) (`Python` · updated Dec 13, 2026) — Quant Tree Turnover: High-frequency GBDT + Capital Turnover trading engine for short-term crypto Up/Down markets
 - [**about-me**](https://github.com/keyvansilverio/about-me) (`JavaScript` · updated Dec 12, 2026) — My CV
-- [**mega-virada-bot**](https://github.com/keyvansilverio/mega-virada-bot) (`Python` · updated Dec 12, 2026) — Análise estatística da Mega-Sena / Mega da Virada e automação assistida via Playwright
-- [**quant-tree-turnover-infra**](https://github.com/keyvansilverio/quant-tree-turnover-infra) (`HCL` · updated Dec 12, 2026) — Oracle Cloud Always Free Terraform IaC & deployment automation for Quant Tree Turnover
 
 ---
 
@@ -184,7 +184,7 @@
 
 <p align="center">
   This <i>README</i> is automatically regenerated every <b>6 hours</b> via GitHub Actions.<br/>
-  Last refresh: <b>Friday, January 1 at 03:05 BRT</b>
+  Last refresh: <b>Friday, January 1 at 16:38 BRT</b>
 </p>
 <p align="center">
   <img alt="Update README Workflow" src="https://github.com/keyvansilverio/keyvansilverio/actions/workflows/update-readme.yml/badge.svg" />
